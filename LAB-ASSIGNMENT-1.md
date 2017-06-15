@@ -14,6 +14,8 @@ This index.html file redirects to html web page which shows whole github creatio
 
 **Note:** This Html files includes all necessary tags like div,span,lists, block and inline elements.
 
-**Here is the Html File:**  
+**## creation of youtube video:**
+A video is recorded using a screen recorder which explains all the creation and deployments and which got embedded into the html page using **iFrame **tag.
+Now everything in local repository is synced to remote github repository and here the assignment ends!
 
-![]()
+
