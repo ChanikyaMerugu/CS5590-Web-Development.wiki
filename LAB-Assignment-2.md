@@ -26,4 +26,4 @@ In this program I downloaded the source file and took up the required mock up pa
 
 ## Online Resume (Responsive):
 
-![] (https://github.com/ChanikyaMerugu/CS5590-Web-Development/blob/master/Assignment-2%20WEB/Documentation/RespnsiveOR.JPG).
+![](https://github.com/ChanikyaMerugu/CS5590-Web-Development/blob/master/Assignment-2%20WEB/Documentation/RespnsiveOR.JPG).
