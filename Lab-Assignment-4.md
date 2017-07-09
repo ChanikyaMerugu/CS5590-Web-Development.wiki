@@ -1,4 +1,6 @@
-Creation of registration page...
+                                                    # Lab Assignment 4
 
-In this program I have created a registration page where the user has to enter the details and confirm is identity. The registration page is created using jQuery and Bootstrap elements.
+
+
+![](https://github.com/ChanikyaMerugu/CS5590-Web-Development/blob/master/Assignment-4%20WEB/Documentation/Tetris.PNG)
 
